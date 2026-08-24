@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+                            <defs>
+                                <path id="circlePath" d="M 150,150 m -60,0 a 60,60 0 0,1 120,0 a 60,60 0 0,1 -120,0"></path>
+                            </defs>
+                            <circle cx="150" cy="100" r="75" fill="none"></circle>
+                            <g>
+                                <use fill="none" href="#circlePath"></use>
+                                <text fill="rgba(0,0,0,0.07)" class="inside__curve-text">
+                                    <textPath href="#circlePath">
+                                        THE MOUZY'S STORY
+                                    </textPath>
+                                </text>
+                            </g>
+                        </svg>

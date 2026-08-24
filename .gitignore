@@ -1,0 +1,4 @@
+.kilo/
+assets/hero/
+*.tmp
+.DS_Store
